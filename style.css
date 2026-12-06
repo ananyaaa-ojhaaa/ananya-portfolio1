@@ -1,0 +1,16 @@
+/* Simple styles. You can change the colours and fonts to your own taste. */
+body{font-family:Arial,Helvetica,sans-serif;line-height:1.6;color:#222;margin:0}
+header,main,footer{max-width:800px;margin:0 auto;padding:1rem}
+header{border-bottom:1px solid #ccc}
+.brand{font-weight:bold;font-size:1.3rem;margin:0}
+nav ul{list-style:none;padding:0}
+nav li{display:inline;margin-right:1rem}
+nav a[aria-current="page"]{font-weight:bold;text-decoration:underline}
+label{display:block;margin-top:.8rem;font-weight:bold}
+input,textarea{width:100%;font-size:1rem;padding:.4rem}
+fieldset{border:1px solid #ccc;padding:1rem}
+button{margin-top:1rem;padding:.5rem 1rem;font-size:1rem}
+footer{border-top:1px solid #ccc;margin-top:2rem}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:0;background:#fff;padding:.5rem}
+:focus-visible{outline:3px solid #0033aa;outline-offset:2px}
